@@ -10,7 +10,7 @@ Days 2-4: Email or Instagram DM. Send 60 pitches, 8 replies; 3 stall; 5 pay half
 
 Days 5-7: Of 5 depositors, 1 ghosts (refund $140); 4 pay balance ($140) and get the ZIP. Four paid jobs done.
 
-Math: 4 x $280 = $1,120, minus $35 Stripe (8 charges at 2.9% + $0.30 on $140). Net $1,085 by day 7. Half before draft, half before ZIP.
+Math: 4 x $280 = $1,120, minus $39 Stripe (9 charges at 2.9% + $0.30 on $140). Net $1,081 by day 7. Half before draft, half before ZIP.
 
 Start cost: $0 (Gmail, Stripe, Cursor agent).
 
