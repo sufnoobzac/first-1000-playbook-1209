@@ -6,11 +6,11 @@ const DEFAULT_OUTPUT_DIR = "/output";
 
 const ENTRY_TEXT = `Day 1: Search Google Maps for "real estate photographer" within 30 miles. The agent lists 30 studios and drafts a 4-line pitch plus one free MLS-style caption set from a photo on each portfolio.
 
-Days 2-4: Email or Instagram DM the pitch. Send 60, expect 8 replies and 3 half deposits ($140) on Stripe. The agent delivers each order in under 24 hours: MLS remarks capped at 1,024 characters, captions for 25 photos, two agent-facing blurbs, and a Fair Housing word check.
+Days 2-4: Email or Instagram DM. Send 60 pitches, 8 replies; 3 stall; 5 pay half deposit ($140) on Stripe. The agent delivers each order in under 24 hours: MLS remarks capped at 1,024 characters, captions for 25 photos, 2 agent blurbs, and a Fair Housing word check.
 
-Days 5-7: You proofread, send files, collect balance ($140). One prospect ghosts; close 4 paid jobs.
+Days 5-7: Of 5 depositors, 1 ghosts (refund $140); 4 pay balance ($140) and get the ZIP. Four paid jobs done.
 
-Math: 4 x $280 = $1,120, minus $33 Stripe. Net $1,087 lands by day 7. Half paid before draft, half before ZIP.
+Math: 4 x $280 = $1,120, minus $35 Stripe (8 charges at 2.9% + $0.30 on $140). Net $1,085 by day 7. Half before draft, half before ZIP.
 
 Start cost: $0 (Gmail, Stripe, Cursor agent).
 
